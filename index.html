@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Multi Chat UI</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- Radio Buttons -->
+  <input type="radio" name="chat" id="c1" checked>
+  <input type="radio" name="chat" id="c2">
+  <input type="radio" name="chat" id="c3">
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <h2>Chats</h2>
+
+    <label for="c1" class="user">
+      <img src="https://i.pravatar.cc/100?img=12">
+      <div>
+        <h4>Alex</h4>
+        <p>Typing...</p>
+      </div>
+    </label>
+
+    <label for="c2" class="user">
+      <img src="https://i.pravatar.cc/100?img=32">
+      <div>
+        <h4>Priya</h4>
+        <p>See you</p>
+      </div>
+    </label>
+
+    <label for="c3" class="user">
+      <img src="https://i.pravatar.cc/100?img=48">
+      <div>
+        <h4>Rahul</h4>
+        <p>Thanks 👍</p>
+      </div>
+    </label>
+  </div>
+
+  <!-- Chat Area -->
+  <div class="chat">
+
+    <!-- Chat 1 -->
+    <div class="chat-box chat1">
+      <div class="header">Alex Johnson</div>
+      <div class="messages">
+        <div class="msg left">Hey! How’s your UI?</div>
+        <div class="msg right">Looks awesome 😄</div>
+      </div>
+      <div class="input">
+        😊 📎
+        <input type="text" placeholder="Type a message...">
+        <button>➤</button>
+      </div>
+    </div>
+
+    <!-- Chat 2 -->
+    <div class="chat-box chat2">
+      <div class="header">Priya</div>
+      <div class="messages">
+        <div class="msg left">Meeting tomorrow?</div>
+        <div class="msg right">Yes sure 👍</div>
+      </div>
+      <div class="input">
+        😊 📎
+        <input type="text" placeholder="Type a message...">
+        <button>➤</button>
+      </div>
+    </div>
+
+    <!-- Chat 3 -->
+    <div class="chat-box chat3">
+      <div class="header">Rahul</div>
+      <div class="messages">
+        <div class="msg left">Project submitted?</div>
+        <div class="msg right">Submitted ✅</div>
+      </div>
+      <div class="input">
+        😊 📎
+        <input type="text" placeholder="Type a message...">
+        <button>➤</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

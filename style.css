@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(120deg,#667eea,#764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.app {
+  width: 900px;
+  height: 580px;
+  background: #cbb4b4;
+  display: flex;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Hide radios */
+input[type="radio"] {
+  display: none;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 280px;
+  background: #cacedf;
+  padding: 15px;
+}
+
+.user {
+  display: flex;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.user:hover {
+  background: #6a6c7d;
+}
+
+.user img {
+  width: 45px;
+  border-radius: 50%;
+}
+
+/* Chat Area */
+.chat {
+  flex: 1;
+  position: relative;
+}
+
+/* Chat Box */
+.chat-box {
+  position: absolute;
+  inset: 0;
+  display: none;
+  flex-direction: column;
+}
+
+.header {
+  background: #424069;
+  color: white;
+  padding: 15px;
+}
+
+/* Messages */
+.messages {
+  flex: 1;
+  padding: 15px;
+  background: #f8f6f9;
+  overflow-y: auto;
+}
+
+.msg {
+  max-width: 60%;
+  padding: 10px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.left {
+  background: white;
+}
+
+.right {
+  background: #6c63ff;
+  color: white;
+  margin-left: auto;
+}
+
+/* Input */
+.input {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border-top: 1px solid #ddd;
+}
+
+.input input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  padding: 10px 14px;
+  cursor: pointer;
+}
+
+/* Switch Chats */
+#c1:checked ~ .chat .chat1 { display: flex; }
+#c2:checked ~ .chat .chat2 { display: flex; }
+#c3:checked ~ .chat .chat3 { display: flex; }
+
+#c1:checked ~ .sidebar label[for="c1"],
+#c2:checked ~ .sidebar label[for="c2"],
+#c3:checked ~ .sidebar label[for="c3"] {
+  background: #dcdfff;
+}
